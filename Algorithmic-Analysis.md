@@ -3,12 +3,10 @@ Theory Notes:
 O(1): Time complexity of a function (or set of statements) is considered as O(1) if it doesn't contain loop, recursion and call to any other non-constant time function.
 For example swap() function has O(1) time complexity.
 A loop or recursion that runs a constant number of times is also considered as O(1). For example the following loop is O(1). 
-
-`   for (int i = 1; i <= c; i++) {  `
-
-        `// some O(1) expressions`
-
-   `}`
+`
+for (int i = 1; i <= c; i++) {
+  // some O(1) expressions
+}`
 O(n): Time Complexity of a loop is considered as O(n) if the loop variables is incremented / decremented by a constant amount. For example following functions have O(n) time complexity.
    // Here c is a positive integer constant   
 
